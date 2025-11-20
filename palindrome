@@ -1,0 +1,21 @@
+import java.util.Scanner;
+public class Main{
+    public static void main(String[] args){
+        Scanner scn=new Scanner(System.in);
+        String a=scn.nextLine();
+        int left,right;
+        left =0;
+        right=a.length()-1;
+        while(left<right){
+            if(a.charAt(left)!=a.charAt(right)){
+                System.out.print("no");
+            
+            return;
+            }
+                left++;
+                right--;
+        }
+            System.out.print("yes");
+        
+    }
+}
